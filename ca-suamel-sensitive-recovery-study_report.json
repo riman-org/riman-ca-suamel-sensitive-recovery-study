@@ -862,5 +862,9 @@
       ],
       "conclusion": "Les données empiriques confirment Suamel™ comme un bio-émulsifiant hautement efficace pour la stabilisation de la barrière post-procédure, particulièrement valorisé pour ses capacités de rétention d'humidité (86,5 % Top-2-Box). Cependant, le succès commercial actuel au Canada est entravé par des problèmes de transparence réglementaire et des perceptions de coûts, entraînant un NPS négatif (-16,0). Les recommandations stratégiques incluent l'accélération de la publication de dossiers de sécurité complets et le ciblage des cliniques esthétiques B2B, qui montrent la réceptivité la plus élevée (moyenne 4,11). En comblant le fossé documentaire et en optimisant la logistique de la chaîne d'approvisionnement, RIMAN peut tirer parti de la solide base clinique de Suamel™ pour saisir la demande croissante de solutions de soins de peau douces étayées scientifiquement sur le marché nord-américain."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
